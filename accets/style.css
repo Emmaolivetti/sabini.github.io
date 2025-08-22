@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --color1: #d47e6b;
+    --color2: #d4a062;
+    --color3: #d9c880;
+    --boton--navbar: #e5e7b3;
+    --hero: #eeede0;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+}
+
+header {
+    background: var(--hero);
+    width: 100%;
+    padding: 0 40px;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+    width: 90px;
+}
+
+.navbar,
+.navbar__list {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar__list {
+    gap: 20px;
+}
+
+.navbar__list li a {
+    color: black;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.btn--iniciar {
+    background-color: var(--boton--navbar);
+    color: black;
+    border: 1px solid black;
+    width: 13%;
+}
+
+/* ================ Hero ================= */
+
+#Hero {
+    background-color: var(--hero);
+    width: 100%;
+    max-width: 1600px;
+    padding: 100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero__container {
+    display: flex;
+}
+
+.hero__info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-right: 180px;
+}
+
+.hero__info h1 {
+    font-size: 60px;
+    width: 100%;
+}
+
+.hero__info p {
+    font-size: 20px;
+    color: grey;
+}
+
+.hero__info img {
+    width: 100px;
+}
+
+.hero__info__bottom {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn--empieza {
+    background-color: var(--color1);
+    color: #3a231e;
+    border: 1px solid #3d241f;
+}
+
+.hero__info__bottom p {
+    color: black;
+    width: 40%;
+}
+
+.hero__info__bottom__img {
+    background-color: var(--color1);
+    border-radius: 10rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero__info__bottom__img img {
+    width: 50px;
+}
+
+.hero__info__right {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+.info__right__img {
+    width: 100%;
+    height: 100%;
+    background: url(./img/img--hero.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+}
+
+.info__right__top {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: absolute;
+    background-color: var(--boton--navbar);
+    border-radius: 10px;
+    padding: 10px;
+    top: 0;
+    right: 0;
+    gap: 4px;
+    transform: translateY(-20px);
+    color: black;
+}
+
+.info__right__top p {
+    font-size: 12px;
+}
+
+.info__right__top a {
+    color: black;
+    text-decoration:underline;
+    font-weight: 500;
+}
+
+.info__right__bottom {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.info__right__bottom2 {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.hero__bottom__container {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.hero__bottom {
+    border-radius: 5px;
+    height: 300px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.hero__bottom__card {
+    background: url(./img/img--hero--1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero__bottom__card2 {
+    background-color: var(--color1);
+    gap: 10px;
+}
+
+.hero__bottom__card2 span {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.hero__bottom__card2 p {
+    width: 70%;
+    text-align: center;
+}
+
+.hero__bottom__card3 {
+    background-color: var(--color3);
+    gap: 10px;
+}
+
+.hero__bottom__card3 span {
+    font-size: 30px;
+}
+
+.hero__bottom__card3 p {
+    width: 70%;
+    text-align: center;
+}
